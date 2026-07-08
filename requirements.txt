@@ -1,0 +1,12 @@
+flask
+langchain
+langchain-community
+faiss-cpu
+langchain_text_splitters
+sentence-transformers
+langchain-ollama
+langchain-huggingface
+redis
+langchain-core==0.1.0
+gevent==23.9.1
+waitress==2.1.2

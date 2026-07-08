@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+.env.*
+
+# Logs
+logs/
+*.log
+
+# Model weights (too large for git; ggml-model-Q4_K_M.gguf is ~6GB)
+*.gguf
+*.bin
+*.safetensors
+
+# OS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
